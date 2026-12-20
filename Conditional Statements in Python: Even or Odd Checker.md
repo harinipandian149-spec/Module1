@@ -21,10 +21,12 @@ else:
     print("ODD")
 
 a = 14
-    ```
+```
 
 ## Output
+
 #### EVEN
 
 
 ## Result
+We  have coded a Even or Odd  checker
