@@ -21,17 +21,13 @@ x = complex(a, b)
 print(x)
 print(x.real)
 print(x.imag)
-a=3
-b=4
 ```
 
 ## Output
+<img width="1712" height="387" alt="Screenshot 2026-12-20 141709" src="https://github.com/user-attachments/assets/794630f3-df6c-4461-a5ea-73f3fe743acf" /> 
 
-```
-(3+4j)
-3.0
-4.0
-```
+
+
 
 ## Result
 We wrote a Python program that reads two integers, creates a complex number using them, and then prints the complex number along with its real and imaginary parts.
