@@ -29,12 +29,8 @@ print("d:", d)
 
 
 ## Output
-```
-a is False
-b is True
-c: 2
-d: 9
-```
+<img width="1348" height="401" alt="Screenshot 2026-12-20 141913" src="https://github.com/user-attachments/assets/175673f8-38fd-47c2-83bd-96a8ade7159a" /> 
+
 
 ## Result
 We wrote a program that evaluates and prints the resultof boolean and arthmetic expressions
